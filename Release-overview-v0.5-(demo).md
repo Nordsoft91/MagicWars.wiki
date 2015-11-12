@@ -1,0 +1,10 @@
+#### Legend:
+* Added (new feature), (+)
+* Removed (functionality removed), (-)
+* Fixed (bug fix), (!)
+* Changed (task), (*)
+* Trivial change, (~)
+* Updated (task, due to changes in third-party code), (U)
+
+## Version 0.5 (demo) - IN PROGRESS
+* (+) Support pop-up text mesages in game
