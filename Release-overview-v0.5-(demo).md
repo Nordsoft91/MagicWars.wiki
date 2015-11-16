@@ -9,3 +9,5 @@
 ## Version 0.5 (demo) - IN PROGRESS
 * (+) Support pop-up text mesages in game
 * (!) Fixed bug with absent border tiles in Flare automap
+* (*) Support import characters from map
+* (+) Added conditions & events system
