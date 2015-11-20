@@ -13,3 +13,4 @@
 * (+) Added conditions & events system
 * (+) Added main menu prototype
 * (!) Fixed iOS write to protected zone bug with automap rules recorder
+* (+) Support dialogs between characters
