@@ -8,3 +8,4 @@ Project table:
 | Sound&Music    | 2        | v.0.5   |
 | Menu           | Done     | v.0.5   |
 | Campaign       | 3        | v.1.0   |
+| Shop           | 1        | v.0.5   |
