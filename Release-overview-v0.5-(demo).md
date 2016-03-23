@@ -25,3 +25,4 @@
 * (+) Animated fire on map added
 * (+) Simple state system added
 * (!) Fixed memory leaks in map switching
+* (*) Migrated to interface V2
